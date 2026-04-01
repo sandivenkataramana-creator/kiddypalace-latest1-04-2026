@@ -1,0 +1,17 @@
+{
+  "announcement": "A WORLD OF JOY, A WORLD OF WONDERS !",
+  "announcements": [
+    {
+      "id": 1771493313336,
+      "text": "If you want, I can also give you perfect gap effect (text disappears during gap, then next starts clean)."
+    },
+    {
+      "id": 1771494066313,
+      "text": "CHANGE 2: ADD rotation useEffect (your rotation is commented)  Below your fetchAnnouncements useEffect, add this:"
+    },
+    {
+      "id": 1771494080441,
+      "text": "CLEARLY what you need to change"
+    }
+  ]
+}
